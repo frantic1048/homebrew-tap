@@ -6,16 +6,16 @@
 class Blend < Formula
   desc "Dotfiles manager powered by Nickel DSL"
   homepage "https://github.com/frantic1048/blend"
-  version "0.4.7"
+  version "0.4.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/frantic1048/blend/releases/download/blend-v#{version}/blend-aarch64-apple-darwin.tar.xz"
-    sha256 "a6edb27976a22a607ec9a6d9879807d4ace48e95a171b3ef538c745a871ede3e"
+    sha256 "aefa1f290edcfaa3b876d93e1965149116b53ad15262e4df4c82bccb9c3312fb"
     elsif Hardware::CPU.intel?
       url "https://github.com/frantic1048/blend/releases/download/blend-v#{version}/blend-x86_64-apple-darwin.tar.xz"
-    sha256 "7e30195360a24fe59cbbb1e62040fa6e33ad27d4091d16b08fa90532ff2136dd"
+    sha256 "1a9a890009cbe5894e769c1b0fd64b9bb71c268c17df30bcf914dbab491794d1"
     else
       odie "blend is not available for this architecture"
     end
@@ -24,10 +24,10 @@ class Blend < Formula
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/frantic1048/blend/releases/download/blend-v#{version}/blend-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e8f836099331c17207b5cb31b2ddd839156dffb4d4c89cab8fbd067cbe671b16"
+      sha256 "0619867cc6915b0ce0275ddee3a56c7bef35df59866bc08bf5b205ac545f300b"
     elsif Hardware::CPU.intel?
       url "https://github.com/frantic1048/blend/releases/download/blend-v#{version}/blend-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "410bdcd150d8419d35bdce9cccafab9f423e9d61aa5e466dccaec37f1ac19e3e"
+      sha256 "cd1a33b470bbb551379a47c58186df084f6501fec4403f95181a3fe2d46f5d06"
     else
       odie "blend is not available for this architecture"
     end
